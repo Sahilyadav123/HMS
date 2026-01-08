@@ -1,0 +1,39 @@
+.footer {
+  background: linear-gradient(180deg, #f8f9fa, #eef2f6);
+  padding: 25px 0;
+  margin-top: 50px;
+  color: #495057;
+  font-size: 14px;
+  border-top: 1px solid #dee2e6;
+  font-weight: bolder;
+}
+
+/* Footer text alignment */
+.footer p {
+  margin: 0;
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* Optional highlight for brand name */
+.footer .brand {
+  font-weight: 600;
+  color: #0d6efd;
+}
+
+/* Optional small links (if you add later) */
+.footer a {
+  color: #495057;
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+.footer a:hover {
+  color: #0d6efd;
+  text-decoration: underline;
+}
+
+.text-muted{
+  color: red;
+
+}

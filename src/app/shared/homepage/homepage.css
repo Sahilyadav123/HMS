@@ -1,0 +1,80 @@
+/* Full-width sharp image */
+.carousel-img {
+  width: 100%;
+  height: 680px;
+  object-fit: cover;
+}
+
+/* Overlay stays same */
+.carousel-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.45);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  color: #ffffff;
+}
+
+/* Heading */
+.carousel-overlay h1 {
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Subtitle */
+.carousel-overlay p {
+  font-size: 16px;
+  opacity: 0.95;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .carousel-img {
+    height: 200px;
+  }
+
+  .carousel-overlay h1 {
+    font-size: 26px;
+  }
+}
+
+.info-card {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  height: 100%;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.info-card img {
+  width: 80%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  margin: 20px;
+}
+
+.info-card h5 {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.info-card p {
+  font-size: 14px;
+  color: #555;
+  margin: 0;
+}
+

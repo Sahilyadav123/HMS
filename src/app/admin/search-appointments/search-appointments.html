@@ -1,0 +1,63 @@
+<div class="search-appointments-page">
+
+  <div class="container">
+
+    <h2 class="title">Search Appointments</h2>
+    <p class="subtitle">Search by patient, doctor, or date</p>
+
+    <!-- Search Filters -->
+    <div class="card filter-card">
+      <div class="row g-3">
+
+        <div class="col-md-6">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="Search by patient or doctor"
+            [(ngModel)]="searchText"
+          />
+        </div>
+
+        <div class="col-md-6">
+          <input
+            type="date"
+            class="form-control"
+            [(ngModel)]="searchDate"
+          />
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Results -->
+    <div class="card table-card">
+      <table class="table table-bordered">
+        <thead class="table-light">
+          <tr>
+            <th>Patient</th>
+            <th>Doctor</th>
+            <th>Date</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr *ngFor="let appt of filteredAppointments">
+            <td>{{ appt.patient }}</td>
+            <td>{{ appt.doctor }}</td>
+            <td>{{ appt.date }}</td>
+            <td>{{ appt.time }}</td>
+          </tr>
+
+          <tr *ngIf="filteredAppointments.length === 0">
+            <td colspan="4" class="text-center">
+              No appointments found
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+</div>

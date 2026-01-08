@@ -1,0 +1,12 @@
+<h2>Edit Profile</h2>
+
+<label>Name</label>
+<input [(ngModel)]="patient.name" />
+
+<label>Email</label>
+<input [(ngModel)]="patient.email" readonly />
+
+<label>Phone</label>
+<input [(ngModel)]="patient.phone" />
+
+<button (click)="save()">Save</button>

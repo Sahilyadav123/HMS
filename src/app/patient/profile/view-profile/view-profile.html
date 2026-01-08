@@ -1,0 +1,24 @@
+<div class="profile-wrapper">
+
+  <div class="profile-card">
+    <h2>My Profile</h2>
+
+    <div class="profile-row">
+      <span>Name</span>
+      <strong>{{ patient.name }}</strong>
+    </div>
+
+    <div class="profile-row">
+      <span>Email</span>
+      <strong>{{ patient.email }}</strong>
+    </div>
+
+    <div class="profile-row">
+      <span>Phone</span>
+      <strong>{{ patient.phone }}</strong>
+    </div>
+
+    <button (click)="editProfile()">Edit Profile</button>
+  </div>
+
+</div>
